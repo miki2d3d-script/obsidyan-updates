@@ -1,14 +1,18 @@
 {
-  "file": "Obsidyan-0.1.22-win64.exe",
+  "file": "Obsidyan-0.1.23-win64.exe",
   "notes": [
-    "If an update installs but its notes file cannot be saved, Obsidyan now knows it was installed: it comes back and paper-sells nothing.",
-    "If an update cannot be copied, Obsidyan tries harder to put the old program file back.",
-    "No update is swapped in if Windows begins to shut down while Obsidyan closes.",
-    "Paper stops for the closed time: hours marked unwatched are taken off again when the missing prices arrive at a later start.",
-    "Paper and demo only. No trading setting changed."
+    "Trade History has a report: net after costs, win rate with its likely range, equity curve, and where the result came from. Under 30 trades it says \"too few\".",
+    "Emergency stop in the top bar on every page. It can also close account positions and paper-sell the Meme Desk, and it names what stayed open.",
+    "Home: what happened since you last looked, how much of each limit is used, and alerts you can turn off one by one in Settings.",
+    "Agent Desk: a Skeptic writes down its objections and what refused trades did afterwards. It only watches; it changes no trade.",
+    "Meme Desk: what rejected coins did afterwards, the result by source, and more coin facts. Record only stays as you set it.",
+    "Optional limits on open risk, per currency and for a losing week. They are off until you set them.",
+    "Fixed: a failed exit is tried again soon, not only at the next candle. The stop is no longer undone by saving the risk settings.",
+    "Fixed: a paper short whose candle touched stop and target counts as a loss, like a long. Earlier short results were too good.",
+    "Paper and demo only. None of your saved settings is changed."
   ],
-  "published_at": "2026-11-30T19:14:00Z",
-  "sha256": "a238e9b4c9cd30e92c5ea1bb63009b5f8e0befe52c57ed8746f4296d1c3c4119",
-  "size": 85738207,
-  "version": "0.1.22"
+  "published_at": "2026-12-01T12:05:58Z",
+  "sha256": "0996f6df6853c6915987f919473f00aff83aa531505276f864e9efce5533b43c",
+  "size": 85861496,
+  "version": "0.1.23"
 }
