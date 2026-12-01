@@ -1,0 +1,14 @@
+{
+  "file": "Obsidyan-0.1.22-win64.exe",
+  "notes": [
+    "If an update installs but its notes file cannot be saved, Obsidyan now knows it was installed: it comes back and paper-sells nothing.",
+    "If an update cannot be copied, Obsidyan tries harder to put the old program file back.",
+    "No update is swapped in if Windows begins to shut down while Obsidyan closes.",
+    "Paper stops for the closed time: hours marked unwatched are taken off again when the missing prices arrive at a later start.",
+    "Paper and demo only. No trading setting changed."
+  ],
+  "published_at": "2026-11-30T19:14:00Z",
+  "sha256": "a238e9b4c9cd30e92c5ea1bb63009b5f8e0befe52c57ed8746f4296d1c3c4119",
+  "size": 85738207,
+  "version": "0.1.22"
+}
