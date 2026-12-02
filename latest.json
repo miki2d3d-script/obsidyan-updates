@@ -1,18 +1,11 @@
 {
-  "file": "Obsidyan-0.1.23-win64.exe",
+  "file": "Obsidyan-0.1.24-win64.exe",
   "notes": [
-    "Trade History has a report: net after costs, win rate with its likely range, equity curve, and where the result came from. Under 30 trades it says \"too few\".",
-    "Emergency stop in the top bar on every page. It can also close account positions and paper-sell the Meme Desk, and it names what stayed open.",
-    "Home: what happened since you last looked, how much of each limit is used, and alerts you can turn off one by one in Settings.",
-    "Agent Desk: a Skeptic writes down its objections and what refused trades did afterwards. It only watches; it changes no trade.",
-    "Meme Desk: what rejected coins did afterwards, the result by source, and more coin facts. Record only stays as you set it.",
-    "Optional limits on open risk, per currency and for a losing week. They are off until you set them.",
-    "Fixed: a failed exit is tried again soon, not only at the next candle. The stop is no longer undone by saving the risk settings.",
-    "Fixed: a paper short whose candle touched stop and target counts as a loss, like a long. Earlier short results were too good.",
-    "Paper and demo only. None of your saved settings is changed."
+    "The mode that sends orders by itself is now called Automatic (it was Demo). It works as before: paper and demo accounts only, every order passes the risk limits first.",
+    "Your saved mode is kept. Paper and demo only."
   ],
-  "published_at": "2026-12-01T12:05:58Z",
-  "sha256": "0996f6df6853c6915987f919473f00aff83aa531505276f864e9efce5533b43c",
-  "size": 85861496,
-  "version": "0.1.23"
+  "published_at": "2026-12-02T12:31:13Z",
+  "sha256": "93e3e1f0ccb9502003286cc44926e0176503e537e191cf2d5db0af124abaf99b",
+  "size": 85861475,
+  "version": "0.1.24"
 }
