@@ -1,11 +1,13 @@
 {
-  "file": "Obsidyan-0.1.24-win64.exe",
+  "file": "Obsidyan-0.1.25-win64.exe",
   "notes": [
-    "The mode that sends orders by itself is now called Automatic (it was Demo). It works as before: paper and demo accounts only, every order passes the risk limits first.",
-    "Your saved mode is kept. Paper and demo only."
+    "Agent Desk now needs MetaTrader 5 (demo). Yahoo paper prices are gone.",
+    "Without MT5 the Agent pages show one Connect MetaTrader 5 (demo) card; Meme Desk, backtests and settings work as before.",
+    "An old paper trade still open is watched until it closes (closing only). Connect MT5 after it is closed.",
+    "If MT5 closes while Obsidyan runs, it waits and carries on by itself within about 30 seconds. Demo accounts only."
   ],
-  "published_at": "2026-12-02T12:31:13Z",
-  "sha256": "93e3e1f0ccb9502003286cc44926e0176503e537e191cf2d5db0af124abaf99b",
-  "size": 85861475,
-  "version": "0.1.24"
+  "published_at": "2026-12-02T23:46:19Z",
+  "sha256": "c062a5666d61f6c0ede375e989bfe6d21c86c191df6915dc2a8ca5cb69fbb06e",
+  "size": 85865616,
+  "version": "0.1.25"
 }
